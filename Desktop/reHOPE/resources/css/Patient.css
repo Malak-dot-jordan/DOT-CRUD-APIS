@@ -1,0 +1,456 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Reset and Base Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F0F0F0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+.header {
+    background-color: #6A2C70;
+    padding: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.header-right {
+    display: flex;
+    align-items:right;
+    gap: 2rem;
+    margin-left: auto;
+    justify-content: flex-end;
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 2px;
+    position: absolute;
+    right: 8px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: -21rem;
+
+}
+
+.logo-icon {
+    background-color: white;
+    color: #6A2C70;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.logo-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 2px solid black;
+}
+
+.logo-text {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* Main Container */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.content-area {
+    margin-bottom: 2rem;
+}
+
+/* Title Section */
+.title-section {
+    margin-bottom: 2rem;
+}
+
+.main-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #666;
+    font-weight: 400;
+}
+
+/* Form Section */
+.form-section {
+    background-color: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 200px;
+}
+
+.form-field label {
+    font-weight: 600;
+    color: #333;
+}
+
+.form-input,
+.form-select {
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    font-size: 1rem;
+    width: 40%;
+    background-color: white;
+}
+
+.form-select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 40px;
+}
+
+.form-right {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.select-prosthetic-btn {
+    background-color: #6A2C70;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.select-prosthetic-btn:hover {
+    background-color: #5a2560;
+}
+
+.body-diagram {
+    width: 150px;
+    height: 300px;
+}
+
+.body-svg {
+    width: 100%;
+    height: 100%;
+}
+
+.save-btn {
+    background-color: #6A2C70;
+    color: white;
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+}
+
+.save-btn:hover {
+    background-color: #5a2560;
+}
+
+/* Bottom Sections */
+.bottom-sections {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.requests-section,
+.doctor-section {
+    flex: 1;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    border: 3px solid #000000;
+}
+
+.requests-table th {
+    background-color: #f8f9fa;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.requests-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+.requests-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-align: center;
+    min-width: 70px;
+}
+
+.status-badge.pending {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.status-badge.available {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-approved {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+.status-rejected {
+    background-color: #fef3c7;
+    color: red;
+}
+/* Actions */
+.actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.action-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.action-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 1rem;
+    }
+
+    .bottom-sections {
+        flex-direction: column;
+    }
+
+    .header-content {
+        padding: 1rem;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .form-fields {
+        flex-direction: column;
+    }
+
+    .form-right {
+        flex-direction: column;
+    }
+
+    .main-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        display: none;
+    }
+
+    .requests-table {
+        font-size: 0.85rem;
+    }
+
+    .requests-table th,
+    .requests-table td {
+        padding: 8px;
+    }
+}
+.container {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin-top: -400px;
+}
+
+.body-container {
+    margin-right: 30px;
+}
+
+.body-image {
+    width: 250px;
+    height: 500px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.prosthetic-selector {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.prosthetic-selector label {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#prosthetic-type {
+    padding: 10px;
+    font-size: 16px;
+    width: 220px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/*////////////////////////////////*/
+.popup-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    background-color: #fff;
+    color: #4a0072; /* بنفسجي غامق */
+    border: 2px solid #b57ee3;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 20px 40px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    z-index: 9999;
+    opacity: 0;
+    animation: fadeInOut 4s ease forwards;
+}
+
+/* نجاح */
+.popup-message.success {
+    background-color: #f3e8ff; /* بنفسجي فاتح */
+    border-color: #b57ee3;
+    color: #4a0072;
+}
+
+/* خطأ */
+.popup-message.error {
+    background-color: #ffe6e6; /* أحمر فاتح */
+    border-color: #f5b5b5;
+    color: #b71c1c;
+}
+
+/* أنيميشن الدخول والخروج */
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+    10% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    90% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+}

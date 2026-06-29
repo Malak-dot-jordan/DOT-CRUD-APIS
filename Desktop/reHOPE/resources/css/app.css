@@ -1,0 +1,625 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary-color: #663366;
+    --primary-dark: #552855;
+    --text-color: #333333;
+    --light-gray: #f5f5f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--light-gray);
+}
+
+.navbar {
+    background-color: var(--primary-color);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+    margin-right: 0.5rem;
+}
+
+.logo span {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.nav-link.active {
+    font-weight: bold;
+}
+
+.nav-link i {
+    margin-left: 5px;
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+.signup-container {
+    display: flex;
+    max-width: 1200px;
+    min-height: 800px;
+    margin: 4rem auto;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.signup-form {
+    flex: 1;
+    padding: 5rem 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.logo-text {
+    color: var(--primary-color);
+    font-size: 4rem;
+    font-weight: 900;
+    margin: -1rem 0 2rem;
+    text-align: center;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 1rem 3rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 25px;
+    font-size: 1rem;
+    color: var(--text-color);
+    outline: none;
+}
+
+.form-group i {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--primary-color);
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+.form-group select.user-type {
+    width: 40%;
+    padding: 0.7rem 2rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23663366' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.8rem center;
+    background-size: 1em;
+    transition: all 0.3s ease;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-group select.user-type:hover {
+    border-color: var(--primary-dark);
+    background-color: var(--light-gray);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(102, 51, 102, 0.1);
+}
+
+.form-group select.user-type:focus {
+    border-color: var(--primary-dark);
+    box-shadow: 0 0 0 3px rgba(102, 51, 102, 0.2);
+    transform: translateY(-1px);
+}
+
+.form-group select.user-type option {
+    padding: 0.7rem;
+    background: white;
+    color: var(--text-color);
+    font-size: 0.9rem;
+}
+
+.form-group select.user-type option:hover {
+    background-color: var(--light-gray);
+}
+
+/* Remove the previous arrow */
+.form-group:has(select.user-type)::after {
+    display: none;
+}
+
+.signup-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.signup-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.login-link {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+.login {
+    color: var(--primary-color);
+    text-decoration: none;
+    margin-left: 0.5rem;
+}
+
+.image-container {
+    flex: 1;
+    background-color: #f8f8f8;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+:root {
+    --primary-color: #663366;
+    --primary-dark: #552855;
+    --text-color: #333333;
+    --light-gray: #f5f5f5;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--white);
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: var(--primary-color);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+    margin-right: 0.5rem;
+}
+
+.logo-img, .footer-logo-img {
+    background-image: url('img/img8.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.logo span {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.nav-link.active {
+    font-weight: bold;
+}
+
+.nav-link i {
+    margin-left: 5px;
+}
+
+/* Hero Section Styles */
+.hero-section {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: absolute;
+    top: 6rem;
+    left: 5%;
+    transform: translateY(0);
+    color: var(--white);
+    z-index: 2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.highlight {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.hero-text {
+    font-size: 2rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.text-line {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text br {
+    display: none;
+}
+
+.hero-text {
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.hero-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Prosthetics Showcase Styles */
+.prosthetics-showcase {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding: 6rem 2rem;
+    width: 100%;
+    background: linear-gradient(to bottom, #000000 0%, var(--primary-color) 100%);
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+.prosthetics-showcase::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(102, 51, 102, 0.9) 100%);
+    z-index: 1;
+}
+
+.prosthetic-card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    width: 400px;
+    transition: transform 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.prosthetic-card:hover {
+    transform: translateY(-15px);
+}
+
+.card-image {
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+}
+
+.prosthetic-card:hover .card-image img {
+    transform: scale(1.1);
+}
+
+.card-content {
+    padding: 2rem;
+}
+
+.card-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.card-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.card-link i {
+    transition: transform 0.3s ease;
+}
+
+.card-link:hover i {
+    transform: translateX(5px);
+}
+
+.prosthetic-card:first-child {
+    width: 350px;
+}
+
+.prosthetic-card:first-child .card-image {
+    height: 350px;
+}
+
+.prosthetic-card:first-child img {
+    object-position: center center;
+    object-fit: contain;
+    padding: 1rem;
+}
+
+.prosthetic-card:nth-child(2) {
+    width: 350px;
+}
+
+.prosthetic-card:nth-child(2) .card-image {
+    height: 350px;
+}
+
+.prosthetic-card:nth-child(2) img {
+    object-position: center center;
+    object-fit: contain;
+    padding: 1rem;
+}
+
+.prosthetic-card:nth-child(3) {
+    width: 350px;
+}
+
+.prosthetic-card:nth-child(3) .card-image {
+    height: 350px;
+}
+
+.prosthetic-card:nth-child(3) img {
+    object-position: center center;
+    object-fit: contain;
+    padding: 1rem;
+    background-color: transparent;
+}
+
+/* Footer Styles */
+.footer {
+    background-color: #1a1a1a;
+    padding: 2rem;
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.footer-logo {
+    background: none;
+}
+
+.footer-logo-img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.footer-social {
+    display: flex;
+    gap: 2rem;
+}
+
+.social-link {
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.social-link:hover {
+    opacity: 1;
+    color: #663366;
+}
+
+.social-link i {
+    font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+    .prosthetics-showcase {
+        flex-direction: column;
+        align-items: center;
+        padding: 4rem 2rem;
+        min-height: auto;
+    }
+
+    .prosthetic-card,
+    .prosthetic-card:first-child,
+    .prosthetic-card:nth-child(2),
+    .prosthetic-card:nth-child(3) {
+        width: 90%;
+        max-width: 500px;
+        margin-bottom: 2rem;
+    }
+
+    .card-image,
+    .prosthetic-card:first-child .card-image,
+    .prosthetic-card:nth-child(2) .card-image,
+    .prosthetic-card:nth-child(3) .card-image {
+        height: 350px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero-content {
+        top: 5rem;
+        left: 5%;
+        width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-text {
+        font-size: 1.6rem;
+        line-height: 1.6;
+    }
+
+    .text-line {
+        margin-bottom: 0.3rem;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+
+.notifications-container {
+    position: fixed;
+    top: 20px;
+    right: 20px; /* على الطرف الأيمن */
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+}
+
+.notification {
+    background-color: #f0f8ff;
+    color: #003366;
+    border-left: 4px solid #007acc;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 14px;
+    position: relative;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.5s ease;
+}
+
+.notification.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* زر الإغلاق */
+.notification .close-btn {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #003366;
+}
